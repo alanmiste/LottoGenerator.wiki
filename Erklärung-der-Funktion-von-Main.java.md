@@ -12,6 +12,23 @@ Main.java ist der Einstiegspunkt für die Ausführung der Anwendung und führt d
 
 5. Wenn zusätzliche Parameter vorhanden sind (wie "-add", "-remove" oder "-display"), führt er den entsprechenden Befehl aus und verwaltet die unglücklichen Zahlen mithilfe der Funktionen `addUnluckyNumbers()`, `removeUnluckyNumbers()` und `displayUnluckyNumbers()`.
 
+
+***
+
+
+## CommandLineParser.java
+
+Der Code in der Datei CommandLineParser.java analysiert die Parameter, die an die Anwendung von der Befehlszeile übergeben wurden, und wandelt sie in ein Array von Zeichenketten um. Hier ist eine schrittweise Erklärung des Codes:
+
+1. Erzeugt ein Objekt vom Typ ArrayList, um die analysierten Parameter zu speichern.
+
+2. Verwendet eine for-Schleife, um jedes Element im Array args zu analysieren und es zur ArrayList hinzuzufügen.
+
+3. Anschließend wird die ArrayList in ein Array von Zeichenketten mithilfe der toArray()-Methode umgewandelt.
+
+4. Schließlich werden die analysierten Parameter mithilfe der logEvent()-Methode aus der Datei Logger.java protokolliert.
+
+
 6. Lädt die unglücklichen Zahlen aus ihrer Textdatei mit `UnluckyNumbersManager` und zeigt sie an, wenn der Befehl "-display" vorhanden ist.
 
 7. Generiert die Zahlen mithilfe des entsprechenden Zahlen-Generators (Lotto oder Eurojackpot) mit `generateNumbers()`.
